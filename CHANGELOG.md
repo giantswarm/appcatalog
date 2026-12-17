@@ -7,6 +7,10 @@ and this project's packages adheres to [Semantic Versioning](http://semver.org/s
 
 ## [Unreleased]
 
+### Changed
+
+- Update architect to v10.20.0 (giantswarm/appcatalog#334)
+
 ## [1.1.1] - 2026-11-02
 
 ### Fixed
